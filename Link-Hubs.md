@@ -21,6 +21,8 @@ To remove a badge from the hub, edit the URL in settings to be blank, then click
 
 When a badge is associated with a Link Hub URL, the default markdown copied by the `<>` icon in the dashboard will now automatically link the badge to your project's Link Hub.
 
+Alternatively, edit the Markdown of a badge to link to the hub using the URL scheme listed above.
+
 Note that this does not update any existing badges or change existing badge behaviour.
 
 ## Limitations
