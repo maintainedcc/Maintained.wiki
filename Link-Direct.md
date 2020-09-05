@@ -8,6 +8,19 @@ Maintained Link Direct is the service that supersedes the old Maintained Link Hu
 
 Link Direct allows users to enter in redirect URLs for badges on their Maintained dashboard. It allows the user to update where their badge redirect URLs point to (in Markdown, text, links, or other places) all without ever having to update or commit anything new.
 
+### How do I use Link Direct?
+
+In your dashboard, do the following:
+
+- Select or create a new badge
+- Open the settings menu by clicking the gear (⚙) icon
+- Click "Advanced Settings" at the bottom
+- Paste a redirect URL into the Link Direct URL field
+- Click "Apply Changes"
+- Copy the Markdown
+
+⚠ Note: You may need to update your badge Markdown in your README or Markdown if you added the badge to your code prior to setting a redirect URL.
+
 ### How does Link Direct work?
 
 When copying the markdown, the URL on click follows the pattern `https://maintained.cc/User/Project/BadgeID/redirect`. This takes the user to a special page that displays the badge's actual redirect URL and allows the user to determine if they want to click on it or not.
