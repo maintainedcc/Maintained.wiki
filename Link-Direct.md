@@ -22,4 +22,6 @@ Link Hubs provided an overview of all the project's redirect URLs in one place. 
 
 ### Migration Steps
 
-If you used Link Hubs before, there is no action needed to migrate to the new Link Direct service. The same URL is used in both services. Because everything is instantly transferred over, Link Hubs will no longer be supported or accessible.
+If you used Link Hubs before, you may need to update your URLs in your Markdown. Instead of using the `User/Project/hub` URL scheme, Maintained Link Direct uses `https://maintained.cc/User/Project/BadgeID/redirect` as the URL scheme. If you aren't sure, you can always copy the Markdown of your badge in your dashboard again. This will give you the correct, updated link of the badge.
+
+Nothing needs to be changed in your Maintained dashboard. Existing badges in Maintained with or without a link attached to them do not need to be altered.
