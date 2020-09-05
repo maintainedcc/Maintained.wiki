@@ -1,6 +1,6 @@
 # Link Direct
 
-![https://maintained.cc/SDBagel/Maintained/6/redirect](https://maintained.cc/SDBagel/Maintained/6/redirect)
+![https://maintained.cc/SDBagel/Maintained/6/redirect](https://maintained.cc/SDBagel/Maintained/6)
 
 Maintained Link Direct is the service that supersedes the old Maintained Link Hubs service.
 
