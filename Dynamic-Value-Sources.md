@@ -24,3 +24,7 @@ Currently, only plaintext APIs are supported. Whatever the API returns will be t
 For example, this badge returns the plaintext API response from `https://wisdomduck.sdbagel.com/api/wisdom/dispense`.
 
 [![https://maintained.cc/SDBagel/MaintainedWiki/1](https://maintained.cc/SDBagel/MaintainedWiki/1)](https://maintained.cc/SDBagel/MaintainedWiki/1/redirect)
+
+### Fallback Text
+
+If a badge's DVS value is set, the "Value" box on the dashboard is treated as fallback text. If the URL specified is invalid or returns an invalid response, the fallback text will be used.
