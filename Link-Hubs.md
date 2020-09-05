@@ -1,5 +1,13 @@
 # Maintained Link Hubs
 
+## !!! Deprecated
+
+Link Hubs are deprecated and are now replaced by [Maintained Link Direct](https://github.com/SDBagel/Maintained/wiki/Link-Direct).
+
+If you used Link Hubs, you may need to update your badge URLs in your Markdown. Get more details on the Link Direct wiki page.
+
+***
+
 Maintained Link Hubs are a fantastic way to centralize and organize important resources related to your project in one place. Use Link Hubs for documentation, download sources, important wiki pages, sponsor information, and more. Link Hubs share the same characteristics as Maintained badges themselves - meaning you can update the titles and values of badges as well as a redirect link specific to the project's Link Hub.
 
 Link Hubs are optional and by default, badges are not displayed on them.
