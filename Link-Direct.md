@@ -1,4 +1,4 @@
-# Link Direct
+## Link Direct
 
 ![https://maintained.cc/SDBagel/Maintained/6/redirect](https://maintained.cc/SDBagel/Maintained/6)
 
